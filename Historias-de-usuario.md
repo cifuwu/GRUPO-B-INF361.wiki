@@ -1,4 +1,4 @@
-Historias de usuario
+## Historias de usuario
 
 1. **Como** estudiante que hace uso de servicios de la universidad, **yo quiero** poder pedir almuerzo hipocalórico y solicitar la cancha o el gimnasio, directamente desde la aplicación, **para** evitar utilizar muchos sistemas/páginas.
 
@@ -6,7 +6,7 @@ Historias de usuario
 
 3. **Como** estudiante, **yo quiero** solicitar certificados y ver mis horarios desde la aplicación, **para** evitar perderme utilizando SIGA.
 
-Criterios de aceptación
+## Criterios de aceptación
 
 1. **Dado** un estudiante que quiere hacer uso de un servicio, **cuando** entra a la sección de servicios, **entonces** podrá solicitar el servicio directamente desde la aplicación.
 
