@@ -38,3 +38,4 @@ Mes 4:
   * Corrección de errores.
 
 Toda la planificación queda graficada en la siguiente Carta Gantt:
+![CARTA_GANTT](https://raw.githubusercontent.com/cifuwu/GRUPO-B-INF361/main/CARTA_GANTT.png)
